@@ -1,0 +1,14 @@
+:root {
+  --primary: #1F6F5F;
+  --secondary: #2d997e;
+  --accent: #14b8a6;
+  --bg: #F8FAFC;
+  --text: #121c35;
+  --dark: #183a38;
+  --box-shadow: 0 0 7px 1px #2e2e2e99;
+  --transition: all 500ms ease;
+}
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}

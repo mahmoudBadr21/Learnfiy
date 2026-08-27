@@ -1,0 +1,22 @@
+.studentDetails td img {
+  height: 100px;
+  object-fit: contain;
+}
+.studentDetails .courseCards {
+  margin-top: 30px;
+}
+.studentDetails .notEnrolled {
+  color: var(--dark);
+  font-size: 22px;
+  text-align: center;
+  margin-top: 20px;
+  text-transform: capitalize;
+}
+.studentDetails .studentDetails-title {
+  font-size: 26px;
+  font-weight: 500;
+  color: var(--text);
+}
+.studentDetails .enrolledCourses .studentDetails-title {
+  margin-top: 40px;
+}

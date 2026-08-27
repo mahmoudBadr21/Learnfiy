@@ -1,0 +1,42 @@
+.courseCard {
+  position: relative;
+  border-radius: 20px;
+  border: 3px solid #959595;
+  overflow: hidden;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.courseCard:hover {
+  border-color: var(--secondary);
+  transform: translateY(-10px);
+  box-shadow: var(--box-shadow);
+}
+.courseCard .courseImage {
+  width: 100%;
+  height: 200px;
+}
+.courseCard .cardContent {
+  padding-inline: 15px;
+  padding-bottom: 10px;
+  text-transform: capitalize;
+}
+.courseCard .cardContent .courseTitle {
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--primary);
+  text-align: center;
+  margin-block: 10px;
+}
+.courseCard .cardContent .courseDesc {
+  font-size: 18px;
+  color: var(--text);
+  margin-bottom: 20px;
+}
+.courseCard .cardContent .level,
+.courseCard .cardContent .price {
+  color: var(--dark);
+  transition: var(--transition);
+}
+.courseCard:hover .cardContent .price {
+  color: var(--primary);
+}

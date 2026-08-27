@@ -1,0 +1,96 @@
+.login,
+.changePass {
+  padding-top: 30px;
+}
+.login form,
+.changePass form {
+  place-self: center;
+  width: max(23vw, 385px);
+  color: #808080;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 25px 30px;
+  border-radius: 14px;
+  border: 2px solid var(--primary);
+  box-shadow: var(--box-shadow);
+}
+.login form .loginTitle,
+.changePass form .changePassTitle {
+  font-size: 26px;
+  color: var(--primary);
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 1px;
+  font-weight: normal;
+}
+.login form .loginFields,
+.changePass form .changePassFields {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.login form .loginFields>div,
+.changePass form .changePassFields>div {
+  position: relative;
+}
+.login form .loginFields input,
+.changePass form .changePassFields input {
+  outline: none;
+  border: 1px solid #c9c9c9;
+  border-radius: 4px;
+  padding: 10px;
+  caret-color: var(--primary);
+  font-size: 14px;
+  color: var(--secondary);
+  width: 100%;
+}
+.login form .loginFields div label,
+.changePass form .changePassFields div label {
+  color: #c9c9c9;
+  position: absolute;
+  font-size: 14px;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  transition: var(--transition);
+}
+.login form .loginFields input:focus + label,
+.login form .loginFields input:not(:placeholder-shown) + label,
+.changePass form .changePassFields input:focus + label,
+.changePass form .changePassFields input:not(:placeholder-shown) + label {
+  top: 0;
+  font-size: 16px;
+  color: var(--primary);
+  background-color: #fff;
+  padding-inline: 5px;
+}
+.login form .loginFields input:focus,
+.changePass form .changePassFields input:focus {
+  border-color: var(--primary);
+}
+.login form .loginFields input#file-upload-button {
+  color: var(--primary);
+}
+.login form button,
+.changePass form button {
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  color: #fff;
+  background-color: var(--primary);
+  font-size: 15px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+.login form button:hover,
+.changePass form button:hover {
+  background-color: var(--secondary);
+}
+.login form p span {
+  color: var(--primary);
+  font-weight: 500;
+  cursor: pointer;
+}

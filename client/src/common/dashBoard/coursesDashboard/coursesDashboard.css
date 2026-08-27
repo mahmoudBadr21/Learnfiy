@@ -1,0 +1,152 @@
+.CoursesDashboard {
+  position: relative;
+}
+.CoursesDashboard .header {
+  text-align: center;
+}
+.CoursesDashboard .header h2 {
+  font-size: 32px;
+  color: var(--text);
+}
+.CoursesDashboard .header p {
+  margin-top: 6px;
+  color: #6b7280;
+}
+.popup {
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  background-color: #00000090;
+  display: grid;
+  border-radius: 24px;
+}
+.AddCourse {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  border-radius: 14px;
+}
+.popup.edit .popup-container {
+  width: 90% !important;
+}
+.AddCourse .AddCourse-container {
+  width: 100% !important;
+}
+.popup-container,
+.AddCourse-container {
+  place-self: center;
+  width: max(23vw, 330px);
+  color: #808080;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 25px 30px;
+  border-radius: 14px;
+}
+.popup-title {
+  text-transform: uppercase;
+  color: var(--primary);
+  font-size: 20px;
+  font-weight: 500;
+}
+.popup-inputs {
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)) !important;
+}
+.popup-inputs,
+.AddCourse-inputs {
+  gap: 20px;
+}
+.popup-inputs>div,
+.AddCourse-inputs>div {
+  position: relative;
+}
+.popup-inputs input,
+.popup-inputs select,
+.popup-inputs textarea,
+.AddCourse-inputs input,
+.AddCourse-inputs select,
+.AddCourse-inputs textarea {
+  outline: none;
+  border: 1px solid #c9c9c9;
+  border-radius: 4px;
+  padding: 10px;
+  caret-color: var(--primary);
+  font-size: 14px;
+  color: var(--secondary);
+  width: 273px;
+  height: 44px;
+}
+.AddCourse-inputs input,
+.AddCourse-inputs select,
+.AddCourse-inputs textarea {
+  width: 315px;
+}
+.popup-inputs textarea,
+.AddCourse-inputs textarea{
+  resize: none;
+}
+.popup-inputs select option:first-of-type,
+.AddCourse-inputs select option:first-of-type {
+  color: #808080;
+}
+.popup-inputs div label,
+.AddCourse-inputs div label {
+  color: #c9c9c9;
+  position: absolute;
+  font-size: 14px;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-65%);
+  pointer-events: none;
+  transition: var(--transition);
+  text-transform: capitalize;
+}
+.AddCourse .error {
+  padding: 10px 20px;
+  justify-content: center;
+  gap: 10px;
+}
+.popup-inputs input:focus + label,
+.popup-inputs input:not(:placeholder-shown) + label,
+.popup-inputs textarea:focus + label,
+.popup-inputs textarea:not(:placeholder-shown) + label,
+.AddCourse-inputs input:focus + label,
+.AddCourse-inputs input:not(:placeholder-shown) + label,
+.AddCourse-inputs textarea:focus + label,
+.AddCourse-inputs textarea:not(:placeholder-shown) + label {
+  top: 0;
+  font-size: 16px;
+  color: var(--primary);
+  background-color: #fff;
+  padding-inline: 5px;
+}
+.popup-inputs input:focus,
+.AddCourse-inputs input:focus {
+  border-color: var(--primary);
+}
+.popup-buttons,
+.AddCourse-buttons {
+  width: 100%;
+  justify-content: center;
+  gap: 85px;
+}
+.CoursesDashboard .dashboard-table .CoursesDachboard-btn {
+  outline: none;
+  border: none;
+  color: #808080;
+  background-color: transparent;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.CoursesDashboard .dashboard-table .CoursesDachboard-btn:hover {
+  color: #ffd700;
+}
+.CoursesDashboard .dashboard-table td:last-child .CoursesDachboard-btn:hover {
+  color: #f00;
+}
+.CoursesDashboard .addCourse .btn {
+  z-index: 0;
+  display: block;
+  margin-top: 25px;
+  margin-inline: auto;
+}

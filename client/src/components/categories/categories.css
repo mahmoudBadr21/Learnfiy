@@ -1,0 +1,14 @@
+.categories .courseCards {
+  margin-block: 50px;
+}
+.categories .notCourses {
+  width: fit-content;
+  padding: 20px 30px;
+  background-color: #cdcdcdab;
+  color: #ff5858;
+  border-radius: 25px;
+  font-weight: normal;
+  font-size: 32px;
+  margin-inline: auto;
+  text-transform: uppercase;
+}

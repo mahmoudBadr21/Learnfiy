@@ -1,0 +1,70 @@
+.dashboard-sidebar {
+  width: 260px;
+  height: 100vh;
+  background: var(--primary);
+  color: #fff;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 25px 18px;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.08);
+}
+.sidebar-logo h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+.sidebar-logo span {
+  color: var(--secondary);
+}
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 40px;
+}
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: white;
+  text-decoration: none;
+  padding: 14px 18px;
+  border-radius: 14px;
+  transition: var(--transition);
+  background: transparent;
+  outline: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+.menu-item:hover {
+  background: #ffffff1f;
+}
+.menu-item.active {
+  background: var(--accent);
+  font-weight: 600;
+}
+.sidebar-bottom {
+  margin-bottom: 20px;
+}
+.logout-btn {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: #14584b;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.logout-btn:hover {
+  background: #0f473c;
+}

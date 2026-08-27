@@ -1,0 +1,32 @@
+.hero {
+  height: 100vh;
+  color: var(--text);
+  background-image: linear-gradient(#dbdbdb7e 5%, #000000c7), url("../../../image/hero-bg.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.hero .hero-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+.hero .hero-content h1,
+.hero .hero-content p {
+  width: fit-content;
+  padding: 20px 30px;
+  background-color: #cdcdcdab;
+  border-radius: 25px;
+  font-weight: normal;
+}
+.hero .hero-content p {
+  font-size: 22px;
+  color: var(--dark);
+}
+.hero .hero-content .btn {
+  background-color: #cdcdcdab;
+}
+.hero .hero-content .btn:hover::before {
+  opacity: .6;
+}
